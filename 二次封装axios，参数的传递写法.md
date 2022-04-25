@@ -1,0 +1,11 @@
+![image](https://user-images.githubusercontent.com/82630782/165078590-03fd011e-b0bf-451c-bfca-73dd2bae6a8e.png)
+先创建一个小仓库，存储对应数据
+![image](https://user-images.githubusercontent.com/82630782/165078649-0d8f93eb-045b-4711-bed5-9888553e5c76.png)
+在将小仓库引入大仓库
+![image](https://user-images.githubusercontent.com/82630782/165078733-8e01c0b2-df6e-4eff-a4b7-695b93dca53c.png)
+zai'y在页面进行传参
+![image](https://user-images.githubusercontent.com/82630782/165079017-ef9f9414-fd19-4a6c-bb61-56ba59b41f31.png)
+![image](https://user-images.githubusercontent.com/82630782/165079015-e9e43776-e07e-4c8a-891e-180cfa1ace0e.png)
+axios的封装
+![image](https://user-images.githubusercontent.com/82630782/165079016-f5ca785b-7c25-4e14-9682-18fa35186e1f.png)
+接口
